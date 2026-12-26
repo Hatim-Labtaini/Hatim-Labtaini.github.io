@@ -1,7 +1,7 @@
 ---
 title: "The freeness property for locally nilpotent derivations of factorial domains"
 collection: publications
-category: articles
+category: manuscripts
 permalink: /publication/2010-10-01-paper-title-number-2
 excerpt: 'This paper is about structural implications of the freeness property of an irreducible locally nilpotent derivation with a unique special fiber, on a unique factorization domain.'
 date: 2026-05-01
