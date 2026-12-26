@@ -9,7 +9,7 @@
 
 main:
   - title: "Publications"
-    url: "https://scholar.google.com/citations?user=R1tli4EAAAAJ&hl=fr&oi=ao"
+    url: /publications/
   - title: "Talks"
     url: /talks/    
 
