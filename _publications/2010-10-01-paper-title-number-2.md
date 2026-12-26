@@ -6,6 +6,7 @@ permalink: /publication/2010-10-01-paper-title-number-2
 excerpt: 'This paper is about characterization of the freeness property in simple Danielewski algebra, and connections to triangular derivations.'
 date: 2025-04-01
 venue: 'Journal of Algebra and Its Applications'
+paperurl: 'https://doi.org/10.1142/S0219498826501884'
 citation: 'M’hammed El Kahoui, Hatim Labtaini, and Mustapha Ouali. "The freeness property for simple Danielewski differential algebras." <i>Journal of Algebra and Its Applications</i>, 25 (14), 2026. DOI: 10.1142/S0219498826501884.'
 ---
 
