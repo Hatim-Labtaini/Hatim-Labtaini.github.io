@@ -2,6 +2,8 @@
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+venue: "Faculty of Sciences Semlalia, Cadi Ayyad University"
+location: "Marrakech, Morocco"
 ---
 
 Teaching Assistant, Faculty of Sciences Semlalia, Cadi Ayyad University (2024–2026).
