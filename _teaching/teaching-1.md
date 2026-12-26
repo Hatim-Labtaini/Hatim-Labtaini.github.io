@@ -1,7 +1,7 @@
 ---
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
+author_profile: false
 type: "Undergraduate Teaching"
 venue: "Faculty of Sciences Semlalia, Cadi Ayyad University"
 location: "Marrakech, Morocco"
