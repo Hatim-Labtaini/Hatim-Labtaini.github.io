@@ -6,7 +6,6 @@ permalink: /publication/2010-10-01-paper-title-number-2
 excerpt: 'This paper is about structural implications of the freeness property of an irreducible locally nilpotent derivation with a unique special fiber, on a unique factorization domain.'
 date: 2026-05-01
 venue: 'Transformation Groups'
-slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
 paperurl: 'https://doi.org/10.1007/s00031-026-09969-9'
 citation: 'M’hammed El Kahoui, Hatim Labtaini, and Mustapha Ouali. "The freeness property for locally nilpotent derivations of factorial domains." <i>Transformation Groups</i> (2026).'
 ---
