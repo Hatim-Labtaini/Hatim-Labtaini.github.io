@@ -1,7 +1,8 @@
 ---
-title: "Teaching"
-permalink: /teaching/
-author_profile: true
+title: "Teaching Assistant"
+collection: teaching
+type: "Undergraduate Teaching"
+date: 2024-09-01
 venue: "Faculty of Sciences Semlalia, Cadi Ayyad University"
 location: "Marrakech, Morocco"
 ---
