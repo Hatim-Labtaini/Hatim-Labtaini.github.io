@@ -7,13 +7,15 @@ redirect_from:
   - /about.html
 ---
 
-I am a mathematician with a PhD in Mathematics from [Cadi Ayyad University](https://www.uca.ma/), Faculty of Sciences Semlalia, Marrakech, Morocco, which I completed in October 2026.
+I hold a recent PhD in Mathematics from [Cadi Ayyad University](https://www.uca.ma/), Faculty of Sciences Semlalia, Marrakech, Morocco.
 
-My research interests lie primarily in **commutative algebra** and **algebraic geometry**, with a particular focus on affine algebraic group actions and locally nilpotent derivations.
+My research interests lie primarily in **commutative algebra** and **algebraic geometry**, with a particular focus on locally nilpotent derivations in characteristic 0.
+
+I am currently seeking postdoctoral research opportunities in commutative algebra and algebraic geometry.
 
 ## Research
 
-My doctoral thesis, *The Freeness Property for Locally Nilpotent Derivations*, was supervised by Professor M'hammed El Kahoui and Professor Mustapha Ouali. My research investigates the freeness property for locally nilpotent derivations and its connections with the structure of affine algebras.
+My doctoral thesis, *The Freeness Property for Locally Nilpotent Derivations*, was supervised by Professor [M'hammed El Kahoui](https://scholar.google.com/citations?user=1bpDxIYAAAAJ&hl=en) and Professor Mustapha Ouali. My research investigates the freeness property for locally nilpotent derivations and its connections with Danielewski-type Algebras.
 
 I have co-authored research articles published in *Transformation Groups* and the *Journal of Algebra and Its Applications*.
 
@@ -26,7 +28,7 @@ I have co-authored research articles published in *Transformation Groups* and th
 
 PhD dissertation, Cadi Ayyad University, 2026.
 
-[Read the thesis online](/thesis/) · [Download the PDF](/files/thesis.pdf)
+[Read the thesis online](/files/Thesis_Labtaini.pdf)
 
 ## Teaching
 
